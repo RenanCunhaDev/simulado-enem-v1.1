@@ -1,0 +1,152 @@
+[
+  {
+    "title": "Desigualdade social e inclusão",
+    "desc": "Impacto das desigualdades e ações públicas",
+    "weight": 5
+  },
+  {
+    "title": "Violência doméstica e políticas de proteção",
+    "desc": "Ações do Estado e sociedade na prevenção",
+    "weight": 5
+  },
+  {
+    "title": "Mudanças climáticas e ações governamentais",
+    "desc": "Prevenção e adaptação frente aos impactos ambientais",
+    "weight": 5
+  },
+  {
+    "title": "Meio ambiente e desenvolvimento sustentável",
+    "desc": "Conflito entre crescimento e preservação",
+    "weight": 4
+  },
+  {
+    "title": "Mobilidade urbana e transporte público",
+    "desc": "Desafios da infraestrutura e impactos sociais",
+    "weight": 4
+  },
+  {
+    "title": "Trabalho infantil e exploração econômica",
+    "desc": "Consequências sociais e legais",
+    "weight": 4
+  },
+  {
+    "title": "Saúde pública e vacinação",
+    "desc": "Políticas de imunização e conscientização",
+    "weight": 4
+  },
+  {
+    "title": "Prevenção ao uso de drogas",
+    "desc": "Educação e políticas públicas de saúde",
+    "weight": 4
+  },
+  {
+    "title": "Saúde mental na juventude",
+    "desc": "Efeitos das redes sociais e pressão acadêmica",
+    "weight": 3
+  },
+  {
+    "title": "Preconceito e diversidade cultural",
+    "desc": "Valorização das culturas e combate à discriminação",
+    "weight": 3
+  },
+  {
+    "title": "Igualdade de gênero",
+    "desc": "Desafios e avanços na sociedade contemporânea",
+    "weight": 3
+  },
+  {
+    "title": "Internet e privacidade de dados",
+    "desc": "Segurança digital e direitos individuais",
+    "weight": 3
+  },
+  {
+    "title": "Cidadania e participação política",
+    "desc": "Engajamento e responsabilidade social",
+    "weight": 3
+  },
+  {
+    "title": "Educação e tecnologia",
+    "desc": "Digitalização do ensino e acesso desigual",
+    "weight": 2
+  },
+  {
+    "title": "Consumo consciente e responsabilidade ambiental",
+    "desc": "Impactos do consumismo e práticas sustentáveis",
+    "weight": 2
+  },
+  {
+    "title": "Acesso à cultura e democratização",
+    "desc": "Inclusão cultural e barreiras sociais",
+    "weight": 2
+  },
+  {
+    "title": "Inclusão de pessoas com deficiência",
+    "desc": "Acessibilidade e políticas de integração",
+    "weight": 2
+  },
+  {
+    "title": "Urbanização e qualidade de vida",
+    "desc": "Impactos do crescimento urbano nas cidades",
+    "weight": 2
+  },
+  {
+    "title": "Fake news e cidadania",
+    "desc": "Desinformação e responsabilidade individual",
+    "weight": 1
+  },
+  {
+    "title": "Cultura digital e educação midiática",
+    "desc": "Formação crítica e consumo consciente de informação",
+    "weight": 1
+  },
+  {
+    "title": "Empreendedorismo jovem",
+    "desc": "Iniciativas de jovens e incentivo à inovação",
+    "weight": 3
+  },
+  {
+    "title": "Segurança alimentar",
+    "desc": "Acesso à alimentação adequada e nutritiva",
+    "weight": 4
+  },
+  {
+    "title": "Adoção de energias renováveis",
+    "desc": "Transição energética e sustentabilidade",
+    "weight": 3
+  },
+  {
+    "title": "Direitos humanos e minorias",
+    "desc": "Proteção e igualdade social",
+    "weight": 5
+  },
+  {
+    "title": "Inclusão digital",
+    "desc": "Acesso à tecnologia e redução da desigualdade",
+    "weight": 2
+  },
+  {
+    "title": "Prevenção de desastres naturais",
+    "desc": "Medidas de proteção e conscientização da população",
+    "weight": 4
+  },
+  {
+    "title": "Trânsito e segurança viária",
+    "desc": "Educação no trânsito e redução de acidentes",
+    "weight": 3
+  },
+  {
+    "title": "Cultura indígena e preservação",
+    "desc": "Valorização e proteção das tradições",
+    "weight": 3
+  },
+  {
+    "title": "Evasão escolar",
+    "desc": "Impactos sociais e estratégias de retenção de estudantes",
+    "weight": 4
+  },
+  {
+    "title": "Esportes e inclusão social",
+    "desc": "Benefícios sociais e educacionais da prática esportiva",
+    "weight": 2
+  }
+]
